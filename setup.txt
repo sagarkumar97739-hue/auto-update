@@ -1,0 +1,7 @@
+One-time setup per project:
+
+Copy versions.py into the project folder
+
+Add from versions import RELEASE_VERSION, CLIENT_VERSION in files that use versions
+
+Replace "OB55" → RELEASE_VERSION, "1.132.1" → CLIENT_VERSION
